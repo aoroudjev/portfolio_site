@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 48 48"
+     fill="none" stroke="#1d1b17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <title>TrainEzPy</title>
+  <desc>Object detection frame enclosing a cube</desc>
+  <path id="detector" d="M5 15 V8 Q5 5 8 5 H15
+    M33 5 H40 Q43 5 43 8 V15
+    M5 33 V40 Q5 43 8 43 H15
+    M33 43 H40 Q43 43 43 40 V33"/>
+  <path id="cube" d="M13 18 L24 12 L35 18 V30 L24 36 L13 30 Z"/>
+  <path id="top-face" d="M13 18 L24 24 L35 18 L24 12 Z" fill="#918b7d"/>
+  <path id="edge" d="M24 24 V36"/>
+</svg>

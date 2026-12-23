@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 48 48"
+     fill="none" stroke="#1d1b17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <title>3D printing</title>
+  <desc>A printer nozzle extruding filament</desc>
+  <path id="inlet" d="M19 11 V5 H29 V11"/>
+  <rect id="heater" x="12" y="11" width="24" height="10" rx="2"/>
+  <path id="nozzle" d="M16 21 L21.5 29 H26.5 L32 21"/>
+  <path id="filament" d="M24 30 V32 Q24 35 21 35 H10 A3.5 3.5 0 0 0 10 42 H41 M29 35 H41" stroke="#514d45"/>
+</svg>

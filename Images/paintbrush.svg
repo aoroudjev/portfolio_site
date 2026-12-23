@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 48 48"
+     fill="none" stroke="#1d1b17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <title>Design</title>
+  <desc>Brush with a tapered handle and warm gray bristles</desc>
+  <path id="handle" d="M15 26 C21 18 34 8 39 5 Q44 3 42 8 C40 14 29 28 22 33 Z"/>
+  <path id="bristles" d="M15 26 C10 26 8 30 8 34 Q8 39 4 41 C14 43 21 41 22 33 Z" fill="#918b7d"/>
+  <path id="band" d="M20 20.5 L27.5 28"/>
+</svg>
