@@ -48,7 +48,7 @@ export function startTypewriter(target, signal) {
             delay = pauseAfterErase;
         }
 
-        target.classList.toggle('paused', full || empty);
+        target.toggleAttribute('data-paused', full || empty);
         timer = setTimeout(tick, delay);
     }
 

@@ -28,7 +28,7 @@ function positionTooltip(link, pointerY) {
 
     if (link.closest('#left-bar')) {
         const top = box.top + (box.height - height) / 2;
-        tooltip.className = 'side';
+        tooltip.dataset.arrow = 'left';
         tooltip.style.left = box.right + gap + 'px';
         tooltip.style.top = Math.max(0, Math.min(top, window.innerHeight - height)) + 'px';
         return;
@@ -39,9 +39,12 @@ function positionTooltip(link, pointerY) {
     const left = Math.max(8, Math.min(center - width / 2, document.documentElement.clientWidth - width - 8));
     const above = box.top - height - gap;
     const below = above < headerBottom;
-    tooltip.className = below ? 'below' : '';
     // A first-row hint must not point at the second row.
-    tooltip.classList.toggle('detached', box.bottom < headerBottom);
+    if (box.bottom < headerBottom) {
+        delete tooltip.dataset.arrow;
+    } else {
+        tooltip.dataset.arrow = below ? 'top' : 'bottom';
+    }
     tooltip.style.left = left + 'px';
     tooltip.style.top = (below ? Math.max(box.bottom, headerBottom) + gap : above) + 'px';
     tooltip.style.setProperty('--arrow-x', center - left + 'px');

@@ -260,7 +260,7 @@ cite {
     line-height: 1.25;
 }
 
-#link-tooltip:not(.detached)::before {
+#link-tooltip[data-arrow]::before {
     content: "";
     position: absolute;
     top: 100%;
@@ -271,11 +271,11 @@ cite {
     background: inherit;
 }
 
-#link-tooltip.below::before {
+#link-tooltip[data-arrow="top"]::before {
     top: 0;
 }
 
-#link-tooltip.side::before {
+#link-tooltip[data-arrow="left"]::before {
     top: 50%;
     left: 0;
 }
@@ -359,7 +359,7 @@ cite {
         font-size: 0.85em;
     }
 
-    #auto-type.paused::after {
+    #auto-type[data-paused]::after {
         animation: blink 0.7s step-end infinite;
     }
 }

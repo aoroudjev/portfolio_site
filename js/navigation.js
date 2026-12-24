@@ -184,4 +184,4 @@ window.addEventListener('keydown', event => {
 });
 
 window.addEventListener('hashchange', loadSection);
-loadSection();
+void loadSection();
