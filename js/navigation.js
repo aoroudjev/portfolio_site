@@ -1,7 +1,16 @@
 const main = document.getElementById('main');
 const sidebar = document.getElementById('left-bar');
 const links = document.querySelectorAll('.navbar a');
-const sections = Array.from(sidebar.querySelectorAll('a'), link => link.hash.slice(1));
+const routes = new Map();
+
+// Use the HTML filenames as routes and keep navigation in the current page.
+for (const link of links) {
+    const section = link.pathname.split('/').pop().replace(/\.html$/, '');
+    routes.set(section, link.href);
+    link.href = '#' + section;
+}
+
+const sections = [...routes.keys()];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let request;
 let transition;
@@ -19,9 +28,27 @@ function slide(offset, entering) {
     });
 }
 
+async function fetchSection(url, signal) {
+    const response = await fetch(url, { signal });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+    // Resolve paths relative to the section before the browser starts loading images.
+    const template = document.createElement('template');
+    template.innerHTML = await response.text();
+    for (const image of template.content.querySelectorAll('img[src]')) {
+        image.src = new URL(image.getAttribute('src'), response.url).href;
+    }
+    for (const link of template.content.querySelectorAll('a[href]')) {
+        const href = new URL(link.getAttribute('href'), response.url).href;
+        const section = sections.find(name => routes.get(name) === href);
+        link.href = section ? '#' + section : href;
+    }
+    return template.content;
+}
+
 async function loadSection() {
     const hash = location.hash.slice(1);
-    const section = sections.includes(hash) ? hash : 'home';
+    const section = routes.has(hash) ? hash : 'home';
     const fromBelow = section === enterAtEnd;
     enterAtEnd = null;
     request?.abort();
@@ -40,9 +67,7 @@ async function loadSection() {
     main.setAttribute('aria-busy', 'true');
 
     try {
-        const response = await fetch(`sections/${section}.html`, { signal });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const html = await response.text();
+        const content = await fetchSection(routes.get(section), signal);
         if (signal.aborted) return;
 
         // Keep the current section visible until the next one is ready.
@@ -55,8 +80,8 @@ async function loadSection() {
             if (signal.aborted) return;
         }
 
-        main.innerHTML = html;
-        window.scrollTo({ top: fromBelow ? main.scrollHeight : 0, behavior: 'instant' });
+        main.replaceChildren(content);
+        window.scrollTo({ top: fromBelow ? document.scrollingElement.scrollHeight : 0, behavior: 'instant' });
         if (animate) slide(offset, true);
 
         if (section === 'home') {

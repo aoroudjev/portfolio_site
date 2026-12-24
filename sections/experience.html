@@ -1,0 +1,78 @@
+<div class="container" id="experience">
+    <h2>Engineering Experience</h2>
+    <hr>
+    <section class="content-group">
+        <div class="content">
+            <h3>Experience at Waters Corporation</h3>
+            <p class="role"><strong>Software Engineer II</strong> <span>Nov 2024 to present</span></p>
+            <p class="role"><strong>QC Technician</strong> <span>Sep 2022 to Nov 2024</span></p>
+            <p><a href="https://docs.google.com/document/d/1dZZFuGr_9gMl8kk3jPH-be2S8ZyteYVuLPF1m7UPdhA/preview" aria-description="Open in Google Docs">View my résumé</a></p>
+        </div>
+    </section>
+    <section class="content">
+        <h3>Scientific computing</h3>
+        <p>
+            At Waters, I write C++ firmware and Python calibration tools for
+            scientific instruments. My background in biochemistry and
+            bioinformatics shapes how I interpret the data. When a signal
+            changes, I want to know whether the sample changed, the instrument
+            responded differently, or the calculation lost precision.
+        </p>
+        <details>
+            <summary>How do you cut the light reaching a detector in half?</summary>
+            <p>
+                Halving a control setting doesn't necessarily halve the light.
+                I use Python to measure how the detector responds as I adjust
+                the optics. Those measurements give me a calibration curve.
+                In the firmware, I use that curve to calculate the setting
+                for a target light level, even between points I measured.
+            </p>
+        </details>
+    </section>
+    <section class="content">
+        <h3>Systems design</h3>
+        <p>
+            I work on both sides of an API, from Rust services to TypeScript
+            interfaces. I design for the times when two components run
+            different versions, a connection drops, or a reply arrives late.
+        </p>
+        <details>
+            <summary>When is a retry safe?</summary>
+            <p>
+                Suppose you send a command to a speaker and get no reply.
+                Sending “turn it up one step” again could raise the volume
+                twice. Repeating “set the volume to five” gives the same
+                result either way. A small change in the API can make
+                recovery that simple.
+            </p>
+        </details>
+    </section>
+    <section class="content">
+        <h3>Debugging and testing</h3>
+        <p>
+            I can follow a problem from the user interface down to the hardware.
+            I'm as comfortable stepping through C++ in a debugger as I am
+            writing a small Python simulation to test a theory. The goal is
+            to turn an intermittent failure into a repeatable test.
+        </p>
+        <details>
+            <summary>Testing a timing problem</summary>
+            <p>
+                Suppose a bug only appears when two messages arrive out of
+                order. An end-to-end test might miss it every time. In a
+                simulator I can force both sequences, test the fix, then
+                check the full workflow on real hardware.
+            </p>
+        </details>
+    </section>
+    <section class="content">
+        <h3>Technical leadership</h3>
+        <p>
+            I've worked as both a technical lead and an individual contributor.
+            When teams want different features, I ask each group to walk me
+            through the decisions they need to make. That helps me see which
+            problems we can solve once for everyone and where we need
+            separate approaches.
+        </p>
+    </section>
+</div>

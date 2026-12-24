@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 48 48"
+     fill="none" stroke="#1d1b17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <title>Gaming</title>
+  <path id="grips" d="M14 10 Q9 10 7 16 C5 22 3 30 3 34 C3 38 7 40 10 37
+                      L17 30 H31 L38 37 C41 40 45 38 45 34 C45 30 43 22 41 16
+                      Q39 10 34 10 Q24 12 14 10 Z"/>
+  <path id="d-pad" d="M13 16 H16 V19 H19 V22 H16 V25 H13 V22 H10 V19 H13 Z"
+        fill="#918b7d" stroke-width="1.5"/>
+  <path id="start-select" d="M21 26 H22.5 M25.5 26 H27" stroke="#514d45"/>
+  <g id="buttons" fill="#1d1b17" stroke="none">
+    <circle cx="33.5" cy="17" r="1.6"/>
+    <circle cx="30" cy="20.5" r="1.6"/>
+    <circle cx="37" cy="20.5" r="1.6"/>
+    <circle cx="33.5" cy="24" r="1.6"/>
+  </g>
+</svg>

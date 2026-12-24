@@ -1,54 +1,87 @@
 <div class="container" id="projects">
     <h2>Projects</h2>
-    <hr style="width: 30%">
-    <p> Here are some projects, complete or in progress. Most are in my <a href="https://github.com/aoroudjev">Github</a>,
-        have a look!</p>
+    <hr>
+    <p>
+        You can find more of my work on <a href="https://github.com/aoroudjev" aria-description="Browse repositories">GitHub</a>.
+    </p>
     <div class="content-group">
         <div class="content">
-            <h2><a href="https://github.com/aoroudjev/PalmPaths_v1" aria-description="View on GitHub">PalmPaths</a></h2>
+            <h3>
+                <a href="https://github.com/aoroudjev/KronoCell" aria-description="View on GitHub">KronoCell</a>
+                <small>In development</small>
+            </h3>
             <p>
-                PalmPaths_v1 is a multiplatform application that I am currently developing. The aim of this
-                application is to use a combination of machine learning, computer vision, and data manipulation to
-                produce a 'reading' of the palm lines. This was initially built using just Kotlin for android
-                devices which I then ported to be a Flutter application for multiplatform use. This will showcase a
-                self-developed algorithm for extracting palm lines from a palm regardless of various palm
-                differences.
+                When two cells cross paths under a microscope, how do you tell
+                which is which in the next frame? I'm building a desktop app
+                to track individual cells through time-lapse images and let
+                researchers correct a track by hand.
+            </p>
+            <p>
+                The prototype uses Rust, Tauri, and React. I can preview image
+                filters on a single frame or apply them across a sequence.
             </p>
         </div>
-        <img class="project-img" src="Images/palmpaths_logo.svg" alt="">
+        <img class="project-img" src="../Images/kronocell.svg" alt="Microscope with a clock for time-lapse imaging">
     </div>
     <div class="content-group">
-        <img class="project-img" src="Images/trainezpy.svg" alt="TrainEzPy">
+        <img class="project-img" src="../Images/palmpaths_logo.svg" alt="Palm with a spiral eye">
         <div class="content">
-            <h2><a href="https://github.com/aoroudjev/TrainEzPy" aria-description="View on GitHub">TrainEzPy</a></h2>
+            <h3><a href="https://github.com/aoroudjev/PalmPaths_v1" aria-description="View on GitHub">PalmPaths</a></h3>
             <p>
-                TrainEzPy is a module made up of a simple set of functions that helps setup and train an object
-                detection model. This currently works for specifically Pascal Voc formatted bounding boxes for
-                exactly one classification. While detecting multiple classes would be fairly easy to add in this
-                program (perhaps in the future), the point is to make it easy to quickly and effectively make a
-                simple model. I made this for my much larger project involving machine learning down below.
+                I built PalmPaths in Kotlin, then moved it to Flutter. My model
+                finds a palm in a 320×320 image. To trace the creases, I map
+                the detection back to the full-resolution photo and combine
+                filters in four directions.
             </p>
-        </div>
-    </div>
-    <div class="content-group">
-        <div class="content">
-            <h2><a href="https://aoroudjev.github.io/reactsweeper/" aria-description="Play live demo">ReactSweeper</a></h2>
             <p>
-                ReactSweeper is a simple minesweeper game I built to learn a bit of TypeScript and the new
-                functional component system of React. This game, although simple, was a fun small project that
-                allowed me to learn more about web development and design. Not much else to say about this one.
-            </p>
-        </div>
-        <img class="project-img" src="Images/sweeper_face.svg" alt="ReactSweeper">
-    </div>
-    <div class="content-group">
-        <div class="content">
-            <h2><a href="https://github.com/aoroudjev/plox" aria-description="View on GitHub">PLox</a></h2>
-            <p>
-                Plox is a simple yet efficient and cleanly written Lox language interpreter. This is written
-                completely in Python. This was developed after reading Crafting Interpreters by Robert Nystrom.
+                I also built <a href="https://github.com/aoroudjev/TrainEzPy" aria-description="View on GitHub">TrainEzPy</a>,
+                a Python tool that draws YOLOv8 predictions alongside the
+                original labels. I can see at a glance whether the detector
+                missed a palm or I labeled it incorrectly.
             </p>
         </div>
     </div>
-    <hr class="section-sep">
+    <div class="content-group">
+        <div class="content">
+            <h3><a href="https://github.com/aoroudjev/GraphicsFlipperExtension" aria-description="View on GitHub">Graphics Flipper</a></h3>
+            <p>
+                When a video plays sound but the screen stays black, switching
+                off hardware acceleration can help. I built a Chrome and Edge
+                extension that puts the switch in the browser toolbar.
+            </p>
+            <p>
+                The TypeScript extension uses native messaging to talk to a
+                C# companion app on Windows. The app changes the setting and
+                restarts the browser.
+            </p>
+        </div>
+        <img class="project-img" src="../Images/graphics_flipper.svg" alt="Browser window with a toggle switch">
+    </div>
+    <div class="content-group">
+        <img class="project-img" src="../Images/pdb_search.svg" alt="Molecular structure under a magnifying glass">
+        <div class="content">
+            <h3>
+                <a href="https://github.com/aoroudjev/pdb_search_n_view" aria-description="View on GitHub">PDB Search 'n View</a>
+                <small>In development</small>
+            </h3>
+            <p>
+                I want to go from a protein's name to a 3D view of its structure
+                without leaving the search results. I wrote a Rust backend with
+                Axum to search the Protein Data Bank and download structures
+                by ID. I'm building the search and viewing interface in React.
+            </p>
+        </div>
+    </div>
+    <div class="content-group">
+        <div class="content">
+            <h3><a href="https://aoroudjev.github.io/reactsweeper/" aria-description="Play live demo">ReactSweeper</a></h3>
+            <p>
+                I learned React and TypeScript by building a version of Minesweeper
+                where the first click is always safe. The trick was deciding when to
+                place the mines. The game waits for your first click, then randomly
+                places mines among the remaining squares.
+            </p>
+        </div>
+        <img class="project-img" src="../Images/sweeper_face.svg" alt="Pixel smile with sunglasses">
+    </div>
 </div>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 48 48"
+     fill="none" stroke="#1d1b17" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>KronoCell</title>
+  <desc>A microscope with a clock for time-lapse imaging</desc>
+  <g id="microscope" transform="translate(-2.1 .5) scale(.97)">
+    <path d="M25 14 C34 13 40 19 40 27 C40 33 37.5 37 34 40 H23
+             C30 39 34.5 34.5 34.5 27 C34.5 22.5 31 19 25 19Z" fill="#918b7d"/>
+    <path d="M8 31 H27 M15 31 Q15 37 22 40"/>
+    <path d="M7 44 Q7 40 11 40 H37 Q41 40 41 44Z" fill="#918b7d"/>
+    <g transform="translate(21.5 15) rotate(30)">
+      <path d="M-2.5 -11.5 H2.5 V-6 H-2.5Z M-3.5 -11.5 H3.5"/>
+      <path d="M-2.6 7 V13 H2.6 V7" fill="#918b7d"/>
+      <rect x="-4.5" y="-6.5" width="9" height="14.5" rx="1.4" fill="#c8c3b3"/>
+    </g>
+    <circle cx="26.5" cy="16.5" r="4" fill="#dad3c1"/>
+    <circle cx="26.5" cy="16.5" r="1.25" fill="#1d1b17" stroke="none"/>
+  </g>
+  <circle cx="34" cy="33.5" r="10.7" fill="#dad3c1"/>
+  <path d="M34 27.5 V33.5 L38 36"/>
+</svg>

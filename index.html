@@ -13,35 +13,38 @@
     <link rel="stylesheet" href="css/style.css">
     <title>Alex O. Portfolio</title>
     <script type="module" src="js/navigation.js"></script>
+    <script type="module" src="js/tooltips.js"></script>
 </head>
 <body>
 
 <!--    Left Bar (hidden on small screens)-->
 <div class="navbar" id="left-bar">
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
-    <a href="#hobbies">HOBBIES</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="#education">EDUCATION</a>
-    <a href="#contact">CONTACT</a>
+    <a href="sections/home.html" aria-description="Back to home">HOME</a>
+    <a href="sections/about.html" aria-description="Meet Me">ABOUT</a>
+    <a href="sections/experience.html" aria-description="Work and résumé">EXPERIENCE</a>
+    <a href="sections/hobbies.html" aria-description="Outside of work">HOBBIES</a>
+    <a href="sections/projects.html" aria-description="Source code and demos">PROJECTS</a>
+    <a href="sections/education.html" aria-description="Degrees and studies">EDUCATION</a>
+    <a href="sections/contact.html" aria-description="Email and profiles">CONTACT</a>
 </div>
 
 <!--Top bar (hidden on larger screens)-->
 <div class="navbar" id="top-bar">
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
-    <a href="#hobbies">HOBBIES</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="#education">EDUCATION</a>
-    <a href="#contact">CONTACT</a>
+    <a href="sections/home.html" aria-description="Back to home">HOME</a>
+    <a href="sections/about.html" aria-description="Meet Me">ABOUT</a>
+    <a href="sections/experience.html" aria-description="Work and résumé">EXPERIENCE</a>
+    <a href="sections/hobbies.html" aria-description="Outside of work">HOBBIES</a>
+    <a href="sections/projects.html" aria-description="Source code and demos">PROJECTS</a>
+    <a href="sections/education.html" aria-description="Degrees and studies">EDUCATION</a>
+    <a href="sections/contact.html" aria-description="Email and profiles">CONTACT</a>
 </div>
 
 <!--Page Container-->
 <main id="main"></main>
+<span id="link-tooltip" aria-hidden="true" hidden></span>
 
 <footer>
-    <p>© Copyright 2023 Alexander Oroudjev</p>
-    <p>Website and assets are all by me with some inspiration taken from free online resources.</p>
+    <p>© 2026 Alexander Oroudjev</p>
 </footer>
 </body>
 </html>

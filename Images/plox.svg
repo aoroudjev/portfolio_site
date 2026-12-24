@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 48 48"
+     fill="none" stroke="#1d1b17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>PLox</title>
+  <desc>A syntax tree for one plus two</desc>
+  <path d="M24 18 V23 M11 29 V25 Q11 23 13 23 H35 Q37 23 37 25 V29"/>
+  <rect x="17" y="4" width="14" height="14" rx="4" fill="#918b7d"/>
+  <path d="M21 11 H27 M24 8 V14"/>
+  <rect x="4" y="29" width="14" height="15" rx="4"/>
+  <rect x="30" y="29" width="14" height="15" rx="4"/>
+  <path d="M9 35 L11 33.5 V40 M9 40 H13"/>
+  <path d="M34.75 35 C35.5 32 40.5 33 39 35.75 L34.75 40 H39.5"/>
+</svg>
